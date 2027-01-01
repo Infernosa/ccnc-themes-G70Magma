@@ -1,0 +1,32 @@
+{
+  "id": "magma-racing-g70",
+  "name": "Genesis Magma Racing",
+  "author": "Infernosa",
+  "version": "1.9",
+  "description": "Genesis G70 Track Concept in graphite and Magma orange",
+  "brands": [
+    "hyundai",
+    "kia"
+  ],
+  "light": false,
+  "colors": {
+    "background": [
+      "#0A0A0B",
+      "#202226",
+      "#191513",
+      "#0B0908"
+    ],
+    "glow1": "#00000000",
+    "glow2": "#00000000",
+    "shade": "#68060402",
+    "card": "#B3101113",
+    "subtext": "#E1DFDB",
+    "accent": "#FF7226"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "icons": "icons",
+  "boot_video": null,
+  "shutdown_video": null,
+  "font": null,
+  "github": "Infernosa"
+}
